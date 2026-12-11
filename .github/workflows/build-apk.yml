@@ -56,6 +56,12 @@ jobs:
       - name: Generate native Android project
         run: npx expo prebuild --platform android --clean
 
+      # Prebuild pins Kotlin 1.9.24, but expo-modules-core's Compose compiler (1.5.15) needs 1.9.25.
+      - name: Set Kotlin version
+        run: |
+          sed -i '/^android.kotlinVersion=/d' android/gradle.properties
+          echo "android.kotlinVersion=1.9.25" >> android/gradle.properties
+
       - name: Build release APK
         working-directory: app/android
         run: ./gradlew assembleRelease --no-daemon
