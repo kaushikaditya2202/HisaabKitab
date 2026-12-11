@@ -56,11 +56,12 @@ jobs:
       - name: Generate native Android project
         run: npx expo prebuild --platform android --clean
 
-      # Prebuild pins Kotlin 1.9.24, but expo-modules-core's Compose compiler (1.5.15) needs 1.9.25.
-      - name: Set Kotlin version
+      # React Native 0.76.5 compiles with Kotlin 1.9.24, but the Expo template defaults to 1.9.25,
+      # which makes expo-modules-core pick the wrong Compose compiler. Same pin as wsl-sdk-setup.sh.
+      - name: Pin Kotlin version
         run: |
           sed -i '/^android.kotlinVersion=/d' android/gradle.properties
-          echo "android.kotlinVersion=1.9.25" >> android/gradle.properties
+          echo "android.kotlinVersion=1.9.24" >> android/gradle.properties
 
       - name: Build release APK
         working-directory: app/android
