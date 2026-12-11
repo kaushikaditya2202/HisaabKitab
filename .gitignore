@@ -1,0 +1,10 @@
+# Secrets
+.env
+**/.env
+
+# Build outputs
+*.apk
+*.aab
+node_modules/
+.expo/
+dist/

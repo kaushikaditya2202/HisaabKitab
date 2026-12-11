@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Lender ledger</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:inherit;text-decoration:none}
+button,input{font-family:inherit}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #0E3B2E;outline-offset:2px}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; display: flex; flex-direction: column; background: #F4F5F1; color: #14201B; font-family: 'Manrope', system-ui, sans-serif; overflow: hidden">
+
+<div style="display: flex; align-items: center; gap: 4px; padding: 20px 20px 0 14px">
+<a href="Main.dc.html" aria-label="Back" style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: center">
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
+</a>
+<div style="width: 40px; height: 40px; border-radius: 20px; background: #E4EFE9; color: #1D5A44; font-weight: 800; font-size: 14px; display: flex; align-items: center; justify-content: center; flex-shrink: 0">SU</div>
+<div style="flex: 1; min-width: 0; margin-left: 6px">
+<div style="font-family: 'Bricolage Grotesque', 'Manrope', sans-serif; font-size: 20px; font-weight: 700; line-height: 1.2">Suresh Uncle</div>
+<div style="font-size: 13px; color: #5B6761">+91 99887 76655</div>
+</div>
+</div>
+
+<div style="margin: 16px 20px 0 20px; padding: 20px; border-radius: 24px; background: #0E3B2E; color: #FFFFFF">
+<div style="font-size: 13px; font-weight: 600; color: #B9CFC5">Still to return</div>
+<div style="font-family: 'Bricolage Grotesque', 'Manrope', sans-serif; font-size: 40px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.1; margin-top: 2px">₹11,000</div>
+<div style="display: flex; margin-top: 16px; padding-top: 14px; border-top: 1px solid #2A5648">
+<div style="flex: 1">
+<div style="font-size: 12px; color: #B9CFC5; font-weight: 600">Received</div>
+<div style="font-size: 17px; font-weight: 800; margin-top: 2px">₹15,000</div>
+</div>
+<div style="flex: 1">
+<div style="font-size: 12px; color: #B9CFC5; font-weight: 600">Returned</div>
+<div style="font-size: 17px; font-weight: 800; margin-top: 2px">₹4,000</div>
+</div>
+</div>
+</div>
+
+<div style="display: flex; align-items: baseline; justify-content: space-between; padding: 24px 20px 10px 20px">
+<div style="font-family: 'Bricolage Grotesque', 'Manrope', sans-serif; font-size: 20px; font-weight: 700">History</div>
+<div style="font-size: 13px; color: #5B6761; font-weight: 600">3 entries</div>
+</div>
+
+<div style="margin: 0 20px; background: #FFFFFF; border: 1px solid #E1E5DF; border-radius: 20px; overflow: hidden">
+
+<div style="display: flex; align-items: center; gap: 12px; padding: 14px 16px">
+<div style="width: 40px; height: 40px; border-radius: 20px; background: #FBEBDD; color: #A8480A; display: flex; align-items: center; justify-content: center; flex-shrink: 0">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M7 7h10v10"/></svg>
+</div>
+<div style="flex: 1; min-width: 0">
+<div style="font-size: 15px; font-weight: 700">First instalment</div>
+<div style="font-size: 13px; color: #5B6761; margin-top: 1px">Returned · 20 Oct 2026</div>
+</div>
+<div style="font-size: 16px; font-weight: 800; color: #A8480A">−₹4,000</div>
+</div>
+
+<div style="height: 1px; background: #E1E5DF; margin: 0 16px"></div>
+
+<div style="display: flex; align-items: center; gap: 12px; padding: 14px 16px">
+<div style="width: 40px; height: 40px; border-radius: 20px; background: #E6EDFB; color: #1B4FBF; display: flex; align-items: center; justify-content: center; flex-shrink: 0">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 7L7 17M17 17H7V7"/></svg>
+</div>
+<div style="flex: 1; min-width: 0">
+<div style="font-size: 15px; font-weight: 700">Medical expense</div>
+<div style="font-size: 13px; color: #5B6761; margin-top: 1px">Received · 10 Oct 2026</div>
+</div>
+<div style="font-size: 16px; font-weight: 800; color: #1B4FBF">+₹5,000</div>
+</div>
+
+<div style="height: 1px; background: #E1E5DF; margin: 0 16px"></div>
+
+<div style="display: flex; align-items: center; gap: 12px; padding: 14px 16px">
+<div style="width: 40px; height: 40px; border-radius: 20px; background: #E6EDFB; color: #1B4FBF; display: flex; align-items: center; justify-content: center; flex-shrink: 0">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 7L7 17M17 17H7V7"/></svg>
+</div>
+<div style="flex: 1; min-width: 0">
+<div style="font-size: 15px; font-weight: 700">For room deposit</div>
+<div style="font-size: 13px; color: #5B6761; margin-top: 1px">Received · 2 Oct 2026</div>
+</div>
+<div style="font-size: 16px; font-weight: 800; color: #1B4FBF">+₹10,000</div>
+</div>
+
+</div>
+
+<div style="margin-top: auto; display: flex; gap: 12px; padding: 16px 20px 28px 20px">
+<a href="AddEntry.dc.html" style="flex: 1; height: 56px; border-radius: 28px; background: #A8480A; color: #FFFFFF; font-weight: 800; font-size: 16px; display: flex; align-items: center; justify-content: center; gap: 8px">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M7 7h10v10"/></svg>
+Returned
+</a>
+<a href="AddEntry.dc.html" style="flex: 1; height: 56px; border-radius: 28px; background: #1B4FBF; color: #FFFFFF; font-weight: 800; font-size: 16px; display: flex; align-items: center; justify-content: center; gap: 8px">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 7L7 17M17 17H7V7"/></svg>
+Received
+</a>
+</div>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>
