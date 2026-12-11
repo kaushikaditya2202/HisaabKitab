@@ -2,7 +2,7 @@
 # expo prebuild + gradlew assembleRelease. No Expo account or EAS quota needed.
 #
 # One-time setup: repo Settings > Secrets and variables > Actions > New repository secret
-#   Name:  EXPO_PUBLIC_API_URL
+#   Name:  API_URL
 #   Value: your Apps Script /exec URL
 #
 # The APK is attached to each run under "Artifacts" (Actions tab > the run > HisaabKitab-apk).
@@ -39,15 +39,16 @@ jobs:
 
       - uses: gradle/actions/setup-gradle@v4
 
+      # The app reads the URL as EXPO_PUBLIC_API_URL (see app.config.ts).
       - name: Write .env from secret
         env:
-          EXPO_PUBLIC_API_URL: ${{ secrets.EXPO_PUBLIC_API_URL }}
+          API_URL: ${{ secrets.API_URL }}
         run: |
-          if [ -z "$EXPO_PUBLIC_API_URL" ]; then
-            echo "::error::Secret EXPO_PUBLIC_API_URL is not set. Add it under Settings > Secrets and variables > Actions."
+          if [ -z "$API_URL" ]; then
+            echo "::error::Secret API_URL is not set. Add it under Settings > Secrets and variables > Actions."
             exit 1
           fi
-          echo "EXPO_PUBLIC_API_URL=$EXPO_PUBLIC_API_URL" > .env
+          echo "EXPO_PUBLIC_API_URL=$API_URL" > .env
 
       - name: Install dependencies
         run: npm ci
